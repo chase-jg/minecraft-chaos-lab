@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "chasemod",
+	"version": "${version}",
+	"name": "Chase Mod",
+	"description": "Gameplay experiments and challenges for Minecraft videos.",
+	"authors": [
+		"fanxin2652"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/chasemod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.fanxin.chasemod.ChaseMod"
+		],
+		"client": [
+			"com.fanxin.chasemod.client.ChaseModClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}
